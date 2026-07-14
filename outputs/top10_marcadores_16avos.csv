@@ -1,0 +1,161 @@
+match_number,partido,score_home,score_away,marcador,probabilidad
+1,South Africa vs Canada,0,1,0 - 1,14.16
+1,South Africa vs Canada,0,2,0 - 2,12.1
+1,South Africa vs Canada,1,1,1 - 1,11.07
+1,South Africa vs Canada,1,2,1 - 2,9.46
+1,South Africa vs Canada,0,0,0 - 0,8.29
+1,South Africa vs Canada,0,3,0 - 3,6.9
+1,South Africa vs Canada,1,0,1 - 0,6.47
+1,South Africa vs Canada,1,3,1 - 3,5.39
+1,South Africa vs Canada,2,1,2 - 1,4.32
+1,South Africa vs Canada,2,2,2 - 2,3.69
+2,Brazil vs Japan,1,1,1 - 1,12.55
+2,Brazil vs Japan,1,0,1 - 0,11.82
+2,Brazil vs Japan,2,1,2 - 1,9.0
+2,Brazil vs Japan,0,1,0 - 1,8.74
+2,Brazil vs Japan,2,0,2 - 0,8.48
+2,Brazil vs Japan,0,0,0 - 0,8.23
+2,Brazil vs Japan,1,2,1 - 2,6.66
+2,Brazil vs Japan,2,2,2 - 2,4.78
+2,Brazil vs Japan,0,2,0 - 2,4.64
+2,Brazil vs Japan,3,1,3 - 1,4.31
+3,Germany vs Paraguay,1,1,1 - 1,11.86
+3,Germany vs Paraguay,1,0,1 - 0,11.36
+3,Germany vs Paraguay,2,1,2 - 1,9.51
+3,Germany vs Paraguay,2,0,2 - 0,9.11
+3,Germany vs Paraguay,0,1,0 - 1,7.39
+3,Germany vs Paraguay,0,0,0 - 0,7.08
+3,Germany vs Paraguay,1,2,1 - 2,6.19
+3,Germany vs Paraguay,3,1,3 - 1,5.08
+3,Germany vs Paraguay,2,2,2 - 2,4.96
+3,Germany vs Paraguay,3,0,3 - 0,4.87
+4,Netherlands vs Morocco,1,1,1 - 1,12.48
+4,Netherlands vs Morocco,1,0,1 - 0,11.97
+4,Netherlands vs Morocco,2,1,2 - 1,9.09
+4,Netherlands vs Morocco,2,0,2 - 0,8.72
+4,Netherlands vs Morocco,0,1,0 - 1,8.56
+4,Netherlands vs Morocco,0,0,0 - 0,8.22
+4,Netherlands vs Morocco,1,2,1 - 2,6.5
+4,Netherlands vs Morocco,2,2,2 - 2,4.74
+4,Netherlands vs Morocco,0,2,0 - 2,4.46
+4,Netherlands vs Morocco,3,1,3 - 1,4.41
+5,Ivory Coast vs Norway,0,1,0 - 1,13.03
+5,Ivory Coast vs Norway,0,2,0 - 2,11.25
+5,Ivory Coast vs Norway,1,1,1 - 1,11.18
+5,Ivory Coast vs Norway,1,2,1 - 2,9.64
+5,Ivory Coast vs Norway,0,0,0 - 0,7.55
+5,Ivory Coast vs Norway,1,0,1 - 0,6.48
+5,Ivory Coast vs Norway,0,3,0 - 3,6.47
+5,Ivory Coast vs Norway,1,3,1 - 3,5.55
+5,Ivory Coast vs Norway,2,1,2 - 1,4.79
+5,Ivory Coast vs Norway,2,2,2 - 2,4.14
+6,France vs Sweden,2,0,2 - 0,12.39
+6,France vs Sweden,1,0,1 - 0,10.14
+6,France vs Sweden,3,0,3 - 0,10.1
+6,France vs Sweden,2,1,2 - 1,9.15
+6,France vs Sweden,1,1,1 - 1,7.48
+6,France vs Sweden,3,1,3 - 1,7.45
+6,France vs Sweden,4,0,4 - 0,6.17
+6,France vs Sweden,4,1,4 - 1,4.56
+6,France vs Sweden,0,0,0 - 0,4.15
+6,France vs Sweden,2,2,2 - 2,3.38
+7,Mexico vs Ecuador,1,1,1 - 1,13.3
+7,Mexico vs Ecuador,1,0,1 - 0,12.4
+7,Mexico vs Ecuador,0,1,0 - 1,11.24
+7,Mexico vs Ecuador,0,0,0 - 0,10.48
+7,Mexico vs Ecuador,2,1,2 - 1,7.87
+7,Mexico vs Ecuador,2,0,2 - 0,7.34
+7,Mexico vs Ecuador,1,2,1 - 2,7.13
+7,Mexico vs Ecuador,0,2,0 - 2,6.02
+7,Mexico vs Ecuador,2,2,2 - 2,4.22
+7,Mexico vs Ecuador,3,1,3 - 1,3.1
+8,England vs DR Congo,2,0,2 - 0,14.78
+8,England vs DR Congo,1,0,1 - 0,13.83
+8,England vs DR Congo,3,0,3 - 0,10.53
+8,England vs DR Congo,2,1,2 - 1,8.88
+8,England vs DR Congo,1,1,1 - 1,8.3
+8,England vs DR Congo,0,0,0 - 0,6.47
+8,England vs DR Congo,3,1,3 - 1,6.32
+8,England vs DR Congo,4,0,4 - 0,5.63
+8,England vs DR Congo,0,1,0 - 1,3.88
+8,England vs DR Congo,4,1,4 - 1,3.38
+9,Belgium vs Senegal,1,1,1 - 1,12.36
+9,Belgium vs Senegal,1,0,1 - 0,11.84
+9,Belgium vs Senegal,2,1,2 - 1,9.18
+9,Belgium vs Senegal,2,0,2 - 0,8.8
+9,Belgium vs Senegal,0,1,0 - 1,8.31
+9,Belgium vs Senegal,0,0,0 - 0,7.97
+9,Belgium vs Senegal,1,2,1 - 2,6.45
+9,Belgium vs Senegal,2,2,2 - 2,4.79
+9,Belgium vs Senegal,3,1,3 - 1,4.55
+9,Belgium vs Senegal,3,0,3 - 0,4.36
+10,United States vs Bosnia and Herzegovina,1,0,1 - 0,13.36
+10,United States vs Bosnia and Herzegovina,2,0,2 - 0,11.61
+10,United States vs Bosnia and Herzegovina,1,1,1 - 1,11.06
+10,United States vs Bosnia and Herzegovina,2,1,2 - 1,9.61
+10,United States vs Bosnia and Herzegovina,0,0,0 - 0,7.69
+10,United States vs Bosnia and Herzegovina,3,0,3 - 0,6.73
+10,United States vs Bosnia and Herzegovina,0,1,0 - 1,6.36
+10,United States vs Bosnia and Herzegovina,3,1,3 - 1,5.57
+10,United States vs Bosnia and Herzegovina,1,2,1 - 2,4.57
+10,United States vs Bosnia and Herzegovina,2,2,2 - 2,3.97
+11,Spain vs Austria,1,0,1 - 0,13.63
+11,Spain vs Austria,2,0,2 - 0,12.71
+11,Spain vs Austria,1,1,1 - 1,10.24
+11,Spain vs Austria,2,1,2 - 1,9.55
+11,Spain vs Austria,3,0,3 - 0,7.91
+11,Spain vs Austria,0,0,0 - 0,7.31
+11,Spain vs Austria,3,1,3 - 1,5.94
+11,Spain vs Austria,0,1,0 - 1,5.49
+11,Spain vs Austria,1,2,1 - 2,3.84
+11,Spain vs Austria,4,0,4 - 0,3.69
+12,Portugal vs Croatia,1,1,1 - 1,12.2
+12,Portugal vs Croatia,1,0,1 - 0,11.9
+12,Portugal vs Croatia,2,1,2 - 1,9.31
+12,Portugal vs Croatia,2,0,2 - 0,9.09
+12,Portugal vs Croatia,0,1,0 - 1,7.99
+12,Portugal vs Croatia,0,0,0 - 0,7.79
+12,Portugal vs Croatia,1,2,1 - 2,6.25
+12,Portugal vs Croatia,2,2,2 - 2,4.77
+12,Portugal vs Croatia,3,1,3 - 1,4.74
+12,Portugal vs Croatia,3,0,3 - 0,4.62
+13,Switzerland vs Algeria,1,0,1 - 0,12.22
+13,Switzerland vs Algeria,1,1,1 - 1,12.1
+13,Switzerland vs Algeria,2,0,2 - 0,9.47
+13,Switzerland vs Algeria,2,1,2 - 1,9.38
+13,Switzerland vs Algeria,0,0,0 - 0,7.89
+13,Switzerland vs Algeria,0,1,0 - 1,7.81
+13,Switzerland vs Algeria,1,2,1 - 2,5.99
+13,Switzerland vs Algeria,3,0,3 - 0,4.89
+13,Switzerland vs Algeria,3,1,3 - 1,4.84
+13,Switzerland vs Algeria,2,2,2 - 2,4.64
+14,Australia vs Egypt,1,0,1 - 0,13.74
+14,Australia vs Egypt,1,1,1 - 1,11.9
+14,Australia vs Egypt,2,0,2 - 0,10.78
+14,Australia vs Egypt,2,1,2 - 1,9.34
+14,Australia vs Egypt,0,0,0 - 0,8.76
+14,Australia vs Egypt,0,1,0 - 1,7.59
+14,Australia vs Egypt,3,0,3 - 0,5.64
+14,Australia vs Egypt,1,2,1 - 2,5.16
+14,Australia vs Egypt,3,1,3 - 1,4.88
+14,Australia vs Egypt,2,2,2 - 2,4.05
+15,Argentina vs Cape Verde,2,0,2 - 0,13.97
+15,Argentina vs Cape Verde,3,0,3 - 0,13.78
+15,Argentina vs Cape Verde,4,0,4 - 0,10.19
+15,Argentina vs Cape Verde,1,0,1 - 0,9.44
+15,Argentina vs Cape Verde,2,1,2 - 1,6.79
+15,Argentina vs Cape Verde,3,1,3 - 1,6.69
+15,Argentina vs Cape Verde,5,0,5 - 0,6.03
+15,Argentina vs Cape Verde,4,1,4 - 1,4.95
+15,Argentina vs Cape Verde,1,1,1 - 1,4.59
+15,Argentina vs Cape Verde,0,0,0 - 0,3.19
+16,Colombia vs Ghana,2,0,2 - 0,13.71
+16,Colombia vs Ghana,3,0,3 - 0,12.82
+16,Colombia vs Ghana,1,0,1 - 0,9.78
+16,Colombia vs Ghana,4,0,4 - 0,8.99
+16,Colombia vs Ghana,2,1,2 - 1,7.56
+16,Colombia vs Ghana,3,1,3 - 1,7.07
+16,Colombia vs Ghana,1,1,1 - 1,5.39
+16,Colombia vs Ghana,5,0,5 - 0,5.04
+16,Colombia vs Ghana,4,1,4 - 1,4.96
+16,Colombia vs Ghana,0,0,0 - 0,3.49

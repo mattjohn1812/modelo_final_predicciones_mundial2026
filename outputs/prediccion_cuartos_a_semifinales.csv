@@ -1,0 +1,5 @@
+match_number,date,kickoff_utc,stage,home_team,away_team,stadium,host_city,host_country,lambda_home,lambda_away,score_home_pred,score_away_pred,marcador_estimado,prob_marcador,prob_home_win,prob_draw,prob_away_win,clase_resultado_90min,resultado_estimado_90min,prob_clasifica_home,prob_clasifica_away,candidato_semifinales,n_simulaciones
+1,2026-07-09,2026-07-09 20:00:00+00:00,quarterfinal,France,Morocco,Boston Stadium,Boston,United States,1.674,0.925,1,0,1 - 0,12.45,54.58,24.37,21.05,home_win,Gana France,66.77,33.23,France,10000
+2,2026-07-10,2026-07-10 19:00:00+00:00,quarterfinal,Spain,Belgium,Los Angeles Stadium,Los Angeles,United States,1.816,0.812,1,0,1 - 0,13.12,62.34,21.74,15.92,home_win,Gana Spain,73.21,26.79,Spain,10000
+3,2026-07-11,2026-07-11 21:00:00+00:00,quarterfinal,Norway,England,Miami Stadium,Miami,United States,1.141,1.373,1,1,1 - 1,12.68,30.57,26.95,42.48,away_win,Gana England,44.05,55.95,England,10000
+4,2026-07-12,2026-07-12 01:00:00+00:00,quarterfinal,Argentina,Switzerland,Kansas City Stadium,Kansas City,United States,1.797,0.825,1,0,1 - 0,13.05,60.38,22.47,17.15,home_win,Gana Argentina,71.62,28.39,Argentina,10000

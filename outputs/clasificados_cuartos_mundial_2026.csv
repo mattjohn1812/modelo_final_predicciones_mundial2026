@@ -1,0 +1,9 @@
+match_number,date,home_team,away_team,prob_clasifica_home,prob_clasifica_away,clasificado_estimado_cuartos
+1,2026-07-04,Canada,Morocco,48.95,51.05,Morocco
+2,2026-07-04,Paraguay,France,35.7,64.3,France
+3,2026-07-05,Brazil,Norway,57.56,42.44,Brazil
+4,2026-07-06,Mexico,England,51.25,48.75,Mexico
+5,2026-07-06,Portugal,Spain,39.95,60.05,Spain
+6,2026-07-07,United States,Belgium,47.99,52.01,Belgium
+7,2026-07-07,Argentina,Egypt,87.29,12.71,Argentina
+8,2026-07-07,Switzerland,Colombia,45.34,54.66,Colombia

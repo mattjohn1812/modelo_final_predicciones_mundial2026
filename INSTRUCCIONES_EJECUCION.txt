@@ -1,0 +1,34 @@
+INSTRUCCIONES DE EJECUCIÓN
+
+1. Instalar dependencias:
+
+   pip install -r requirements.txt
+
+2. Ejecutar el flujo completo:
+
+   python 01_construir_data_modelo.py
+   python 02_entrenar_predecir_modelos.py
+   python 06_actualizar_fixture_16avos_modelo.py
+   python 07_predecir_octavistas.py
+   python 07b_predecir_cuartofinalistas.py
+   python 09_actualizar_fixture_cuartos_modelo.py
+   python 08_predecir_semifinalistas.py
+   python 11_proyectar_finalistas.py
+   python 10_ver_metricas_modelos.py
+
+3. Archivos de entrada principales:
+
+   data/dataset_modelo_train_ready_1993.csv
+   data/dataset_16avos_2026_para_predecir.csv
+   data/dataset_octavos_2026_para_predecir.csv
+   data/dataset_cuartos_2026_para_predecir.csv
+
+4. Archivos de salida principales:
+
+   outputs/prediccion_16avos_a_octavos.csv
+   outputs/clasificados_octavos_mundial_2026.csv
+   outputs/prediccion_octavos_a_cuartos.csv
+   outputs/clasificados_cuartos_mundial_2026.csv
+   outputs/prediccion_cuartos_a_semifinales.csv
+   outputs/semifinalistas_estimados_mundial_2026.csv
+   outputs/finalistas_estimados_mundial_2026.csv

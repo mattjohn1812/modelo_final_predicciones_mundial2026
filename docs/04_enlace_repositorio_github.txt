@@ -1,0 +1,5 @@
+ENLACE DEL REPOSITORIO
+
+https://github.com/mattjohn1812/modelo-cuartos-mundial-2026
+
+Para entregar el proyecto se recomienda compartir el enlace del repositorio sin la extensión .git.

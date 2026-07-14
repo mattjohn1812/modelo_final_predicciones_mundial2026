@@ -1,0 +1,20 @@
+
+\documentclass{beamer}
+\usetheme{Madrid}
+\title{Modelo predictivo para cuartos de final del Mundial FIFA 2026}
+\author{Grupo 7}
+\date{2026}
+\begin{document}
+\frame{\titlepage}
+\begin{frame}{Objetivo}
+Estimar marcadores, probabilidades de clasificación a semifinales y proyección de finalistas mediante regresión de Poisson y simulación Monte Carlo.
+\end{frame}
+\begin{frame}{Modelo de Poisson}
+\[P(X=k)=\frac{e^{-\lambda}\lambda^k}{k!}\]
+\[\log(\lambda_i)=\beta_0+\beta_1x_{i1}+\cdots+\beta_px_{ip}\]
+\end{frame}
+\begin{frame}{Clasificación eliminatoria}
+\[P(Clasifica_H)=P(Gana_H)+\frac{P(Empate)}{2}\]
+\[P(Clasifica_A)=P(Gana_A)+\frac{P(Empate)}{2}\]
+\end{frame}
+\end{document}

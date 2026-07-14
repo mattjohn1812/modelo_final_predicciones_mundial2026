@@ -1,0 +1,5 @@
+modelo,variable,MAE,RMSE,Accuracy,F1_macro,LogLoss
+Poisson home_score,home_score,1.0124,1.3199,,,
+Poisson away_score,away_score,0.82,1.0856,,,
+Resultado derivado de Poisson,result,,,0.5981,0.4411,0.8712
+Regresión logística multinomial,result,,,0.5731,0.5205,0.8881

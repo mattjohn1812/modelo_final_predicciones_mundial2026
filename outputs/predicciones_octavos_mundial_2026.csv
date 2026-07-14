@@ -1,0 +1,9 @@
+match_number,date,kickoff_utc,stage,home_team,away_team,stadium,host_city,host_country,lambda_home,lambda_away,score_home_pred,score_away_pred,marcador_estimado,prob_marcador,prob_home_win,prob_draw,prob_away_win,clase_resultado_90min,resultado_estimado_90min,prob_clasifica_home,prob_clasifica_away,candidato_cuartos,n_simulaciones
+1,2026-07-04,2026-07-04 17:00:00+00:00,round-of-16,Canada,Morocco,Estadio Houston,Houston,United States,1.186,1.226,1,1,1 - 1,13.03,35.55,26.81,37.64,away_win,Gana Morocco,48.95,51.05,Morocco,10000
+2,2026-07-04,2026-07-04 21:00:00+00:00,round-of-16,Paraguay,France,Estadio Filadelfia,Philadelphia,United States,0.999,1.673,0,1,0 - 1,11.57,23.28,24.85,51.87,away_win,Gana France,35.7,64.3,France,10000
+3,2026-07-05,2026-07-05 20:00:00+00:00,round-of-16,Brazil,Norway,Estadio Nueva York Nueva Jersey,East Rutherford,United States,1.444,1.117,1,1,1 - 1,12.46,44.45,26.23,29.32,home_win,Gana Brazil,57.56,42.44,Brazil,10000
+4,2026-07-06,2026-07-06 00:00:00+00:00,round-of-16,Mexico,England,Estadio de la Ciudad de México,Mexico City,Mexico,1.146,1.118,1,1,1 - 1,13.32,37.01,28.48,34.51,home_win,Gana Mexico,51.25,48.75,Mexico,10000
+5,2026-07-06,2026-07-06 19:00:00+00:00,round-of-16,Portugal,Spain,Estadio Dallas,Arlington,United States,0.965,1.367,0,1,0 - 1,13.27,26.43,27.03,46.54,away_win,Gana Spain,39.95,60.05,Spain,10000
+6,2026-07-07,2026-07-07 00:00:00+00:00,round-of-16,United States,Belgium,Campo Seattle,Seattle,United States,1.221,1.333,1,1,1 - 1,12.66,34.56,26.87,38.57,away_win,Gana Belgium,47.99,52.01,Belgium,10000
+7,2026-07-07,2026-07-07 16:00:00+00:00,round-of-16,Argentina,Egypt,Estadio Atlanta,Atlanta,United States,2.528,0.53,2,0,2 - 0,15.01,80.65,13.28,6.07,home_win,Gana Argentina,87.29,12.71,Argentina,10000
+8,2026-07-07,2026-07-07 20:00:00+00:00,round-of-16,Switzerland,Colombia,BC Place de Vancouver,Vancouver,Canada,1.191,1.392,1,1,1 - 1,12.53,31.64,27.4,40.96,away_win,Gana Colombia,45.34,54.66,Colombia,10000

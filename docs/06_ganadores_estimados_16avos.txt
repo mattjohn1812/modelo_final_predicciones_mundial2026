@@ -1,0 +1,19 @@
+GANADORES ESTIMADOS EN 16AVOS / RONDA DE 32
+
+    home_team              away_team marcador_estimado  prob_clasifica_home  prob_clasifica_away candidato_octavos
+ South Africa                 Canada             0 - 1                28.77                71.23            Canada
+       Brazil                  Japan             1 - 1                59.90                40.10            Brazil
+      Germany               Paraguay             1 - 1                62.71                37.29           Germany
+  Netherlands                Morocco             1 - 1                60.44                39.55       Netherlands
+  Ivory Coast                 Norway             0 - 1                29.86                70.14            Norway
+       France                 Sweden             2 - 0                82.86                17.14            France
+       Mexico                Ecuador             1 - 1                52.92                47.08            Mexico
+      England               DR Congo             2 - 0                81.99                18.02           England
+      Belgium                Senegal             1 - 1                60.71                39.29           Belgium
+United States Bosnia and Herzegovina             1 - 0                70.54                29.46     United States
+        Spain                Austria             1 - 0                74.80                25.20             Spain
+     Portugal                Croatia             1 - 1                61.28                38.72          Portugal
+  Switzerland                Algeria             1 - 0                63.45                36.56       Switzerland
+    Australia                  Egypt             1 - 0                67.05                32.95         Australia
+    Argentina             Cape Verde             2 - 0                91.51                 8.49         Argentina
+     Colombia                  Ghana             2 - 0                90.06                 9.94          Colombia

@@ -1,0 +1,19 @@
+SEMIFINALISTAS ESTIMADOS - CUARTOS DE FINAL
+
+Criterio: mayor probabilidad de clasificación, usando P(gana) + P(empate)/2.
+
+France vs Morocco: marcador estimado 1 - 0; clasificado estimado: France.
+  Lambda France: 1.674 | Lambda Morocco: 0.925
+  Prob. clasifica France: 66.77% | Prob. clasifica Morocco: 33.23%
+
+Spain vs Belgium: marcador estimado 1 - 0; clasificado estimado: Spain.
+  Lambda Spain: 1.816 | Lambda Belgium: 0.812
+  Prob. clasifica Spain: 73.21% | Prob. clasifica Belgium: 26.79%
+
+Norway vs England: marcador estimado 1 - 1; clasificado estimado: England.
+  Lambda Norway: 1.141 | Lambda England: 1.373
+  Prob. clasifica Norway: 44.05% | Prob. clasifica England: 55.95%
+
+Argentina vs Switzerland: marcador estimado 1 - 0; clasificado estimado: Argentina.
+  Lambda Argentina: 1.797 | Lambda Switzerland: 0.825
+  Prob. clasifica Argentina: 71.62% | Prob. clasifica Switzerland: 28.39%

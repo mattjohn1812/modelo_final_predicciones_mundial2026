@@ -1,0 +1,15 @@
+FINALISTAS ESTIMADOS - PROYECCIÓN DESDE CUARTOS
+
+La proyección de finalistas se obtiene después de estimar semifinalistas y construir dos semifinales proyectadas.
+
+Semifinal estimada: France vs Spain
+  Score estimado: 1 - 1
+  Finalista estimado: Spain
+  Prob. clasifica France: 45.51% | Prob. clasifica Spain: 54.5%
+
+Semifinal estimada: England vs Argentina
+  Score estimado: 1 - 1
+  Finalista estimado: Argentina
+  Prob. clasifica England: 45.62% | Prob. clasifica Argentina: 54.38%
+
+Finalistas estimados: Spain, Argentina

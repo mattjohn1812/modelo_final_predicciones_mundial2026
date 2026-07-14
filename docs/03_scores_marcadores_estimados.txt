@@ -1,0 +1,27 @@
+SCORES O MARCADORES ESTIMADOS - CUARTOS
+
+El score estimado se obtiene del marcador con mayor probabilidad conjunta bajo distribución de Poisson.
+
+France vs Morocco
+  lambda_home: 1.674
+  lambda_away: 0.925
+  score estimado: 1 - 0
+  probabilidad del score: 12.45%
+
+Spain vs Belgium
+  lambda_home: 1.816
+  lambda_away: 0.812
+  score estimado: 1 - 0
+  probabilidad del score: 13.12%
+
+Norway vs England
+  lambda_home: 1.141
+  lambda_away: 1.373
+  score estimado: 1 - 1
+  probabilidad del score: 12.68%
+
+Argentina vs Switzerland
+  lambda_home: 1.797
+  lambda_away: 0.825
+  score estimado: 1 - 0
+  probabilidad del score: 13.05%
